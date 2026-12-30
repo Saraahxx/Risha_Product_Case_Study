@@ -19,13 +19,12 @@ The project explored challenges associated with motivating children to develop h
 
 As a member of the graduation project team, I contributed to:
 
-- Problem identification and user needs analysis.
-- Requirements gathering and analysis.
-- System analysis and design.
-- Project documentation.
-- User flow and interface design.
-- Software development.
-- Final project report preparation and presentation.
+- Gathered and analyzed user needs, translating them into functional requirements and product features.
+- Defined application functionality and mapped user flows in alignment with product objectives.
+- Contributed to product concept development and interactive prototyping using Figma to visualize key user journeys.
+- Contributed to problem identification, system analysis and design, and interface design.
+- Contributed to project documentation and software development.
+- Prepared the final project report and presentation as part of the team.
 
 ## Product Capabilities
 
@@ -41,7 +40,7 @@ The project combined requirements engineering, system design, user flow developm
 
 ## Technologies
 
-Flutter, Dart, Firebase, Google Apps Script, and Google Sheets.
+Flutter, Dart, Firebase, Google Apps Script, Google Sheets, and Figma (interactive prototyping).
 
 ## Skills Demonstrated
 
@@ -50,6 +49,7 @@ Flutter, Dart, Firebase, Google Apps Script, and Google Sheets.
 - User Needs Analysis
 - System Analysis and Design
 - User Flow Development
+- Interactive Prototyping (Figma)
 - Technical Documentation
 - Team Collaboration
 - Product Development
